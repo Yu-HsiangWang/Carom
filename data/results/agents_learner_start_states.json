@@ -1,0 +1,107 @@
+[
+  {
+    "id": "E9_dqn_csrl_s0",
+    "kind": "net",
+    "path": "runs/E9_dqn_csrl_s0_20261129_005044/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_dqn_csrl_s1",
+    "kind": "net",
+    "path": "runs/E9_dqn_csrl_s1_20261129_031904/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_dqn_csrl_s2",
+    "kind": "net",
+    "path": "runs/E9_dqn_csrl_s2_20261129_052744/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_dqn_std_s0",
+    "kind": "net",
+    "path": "runs/E9_dqn_std_s0_20261129_003404/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_dqn_std_s1",
+    "kind": "net",
+    "path": "runs/E9_dqn_std_s1_20261129_022924/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_dqn_std_s2",
+    "kind": "net",
+    "path": "runs/E9_dqn_std_s2_20261129_052554/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_csrl_s0",
+    "kind": "net",
+    "path": "runs/E9_ppo_csrl_s0_20261129_002854/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_csrl_s1",
+    "kind": "net",
+    "path": "runs/E9_ppo_csrl_s1_20261129_020204/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_csrl_s2",
+    "kind": "net",
+    "path": "runs/E9_ppo_csrl_s2_20261129_042354/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_drill_s0",
+    "kind": "net",
+    "path": "runs/E9_ppo_drill_s0_20261129_195912/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_drill_s1",
+    "kind": "net",
+    "path": "runs/E9_ppo_drill_s1_20261129_204952/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_drill_s2",
+    "kind": "net",
+    "path": "runs/E9_ppo_drill_s2_20261129_213902/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_std_s0",
+    "kind": "net",
+    "path": "runs/E9_ppo_std_s0_20261128_232014/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_std_s1",
+    "kind": "net",
+    "path": "runs/E9_ppo_std_s1_20261129_014624/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_std_s2",
+    "kind": "net",
+    "path": "runs/E9_ppo_std_s2_20261129_033924/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  }
+]

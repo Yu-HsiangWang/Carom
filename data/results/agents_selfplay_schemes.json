@@ -1,0 +1,86 @@
+[
+  {
+    "id": "E1_fsp_s0",
+    "kind": "net",
+    "path": "runs/E1_fsp_s0_20261128_183828/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_fsp_s1",
+    "kind": "net",
+    "path": "runs/E1_fsp_s1_20261128_195027/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_fsp_s2",
+    "kind": "net",
+    "path": "runs/E1_fsp_s2_20261128_195238/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_league_s0",
+    "kind": "net",
+    "path": "runs/E1_league_s0_20261128_205558/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_league_s1",
+    "kind": "net",
+    "path": "runs/E1_league_s1_20261128_205918/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_league_s2",
+    "kind": "net",
+    "path": "runs/E1_league_s2_20261128_210218/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_naive_s0",
+    "kind": "net",
+    "path": "runs/E1_naive_s0_20261128_183828/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_naive_s1",
+    "kind": "net",
+    "path": "runs/E1_naive_s1_20261128_183829/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_naive_s2",
+    "kind": "net",
+    "path": "runs/E1_naive_s2_20261128_183828/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_pfsp_s0",
+    "kind": "net",
+    "path": "runs/E1_pfsp_s0_20261128_195457/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_pfsp_s1",
+    "kind": "net",
+    "path": "runs/E1_pfsp_s1_20261128_200157/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_pfsp_s2",
+    "kind": "net",
+    "path": "runs/E1_pfsp_s2_20261128_205328/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  }
+]

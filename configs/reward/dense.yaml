@@ -1,0 +1,7 @@
+# Dense: win/loss + hit events (annealed) + potential-based per-step shaping (kept on;
+# potential-based shaping preserves the optimal policy, Ng et al. 1999).
+name: dense
+hit_reward: 0.2
+anneal_frac: 0.5
+dense_aim: 0.1
+dense_zone: 0.1

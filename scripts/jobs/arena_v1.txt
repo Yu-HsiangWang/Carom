@@ -1,0 +1,9 @@
+# The Arena v1 training: showcase tanks under Arena rules (volleys of 1-5 shells, 5 bounces, full information),
+# PFSP self-play PPO, one per reward design, all with the ballistic sight (bank-shot features). Budgets follow the sample needs reported for
+# dense < sparse < binary rewards (SediBY571's AlphaNIST reproduction); 4096 arenas x 64 steps
+# = 262,144 samples per update, the batch used there. Budgets fit one shared 4090 by the
+# deadline (Arena steps cost ~2.6x classic ones: 10 shells x 5 bounces); runs whose learning
+# curve is still climbing at the end extend themselves by +50%, up to 2x (rl/extend.py).
+carom-train exp=E10 tag=E10_binary selfplay=pfsp reward=binary maps=all_mazes selfplay.bot_frac=0.15 num_envs=4096 budget_steps=1500000000 +env.volley_max=5 +env.volley_cooldown=3.0 +env.shell_max_bounces=5 +env.shell_lifetime=5.0 +env.max_shells=10 +env.fog_of_war=false +env.shell_obs_range=24.0 +env.ballistic_sight=true extend.enabled=true seed=0
+carom-train exp=E10 tag=E10_sparse selfplay=pfsp reward=shaped maps=all_mazes selfplay.bot_frac=0.15 num_envs=4096 budget_steps=1000000000 +env.volley_max=5 +env.volley_cooldown=3.0 +env.shell_max_bounces=5 +env.shell_lifetime=5.0 +env.max_shells=10 +env.fog_of_war=false +env.shell_obs_range=24.0 +env.ballistic_sight=true extend.enabled=true seed=0
+carom-train exp=E10 tag=E10_dense selfplay=pfsp reward=dense maps=all_mazes selfplay.bot_frac=0.15 num_envs=4096 budget_steps=600000000 +env.volley_max=5 +env.volley_cooldown=3.0 +env.shell_max_bounces=5 +env.shell_lifetime=5.0 +env.max_shells=10 +env.fog_of_war=false +env.shell_obs_range=24.0 +env.ballistic_sight=true extend.enabled=true seed=0

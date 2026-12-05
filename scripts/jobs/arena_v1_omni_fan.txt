@@ -1,0 +1,7 @@
+# Arena v1 RL-Omni fine-tunes (2026-11-29): both start from E10_omni's final policy and its
+# opponent pool (init.run) and train 200M more steps with a gentler step size (lr 1e-4, entropy
+# 0.001, where E10_omni ended). E10_omni_fan adds a seventh OmniReset region: the dodge drill
+# fired as a 2-5 shell volley (omni.fan). E10_omni_more is the control: the same, without fan
+# drills.
+carom-train exp=E10 tag=E10_omni_fan selfplay=pfsp reward=dense maps=all_mazes selfplay.bot_frac=0.15 num_envs=4096 budget_steps=200000000 omni.enabled=true omni.fan=true init.run=runs/E10_omni_2* ppo.lr=1.0e-4 ppo.ent_coef=0.001 +env.volley_max=5 +env.volley_cooldown=3.0 +env.shell_max_bounces=5 +env.shell_lifetime=5.0 +env.max_shells=10 +env.fog_of_war=false +env.shell_obs_range=24.0 +env.ballistic_sight=true seed=0
+carom-train exp=E10 tag=E10_omni_more selfplay=pfsp reward=dense maps=all_mazes selfplay.bot_frac=0.15 num_envs=4096 budget_steps=200000000 omni.enabled=true init.run=runs/E10_omni_2* ppo.lr=1.0e-4 ppo.ent_coef=0.001 +env.volley_max=5 +env.volley_cooldown=3.0 +env.shell_max_bounces=5 +env.shell_lifetime=5.0 +env.max_shells=10 +env.fog_of_war=false +env.shell_obs_range=24.0 +env.ballistic_sight=true seed=0

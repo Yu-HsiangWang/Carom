@@ -1,0 +1,5 @@
+# The PPO hyperparameter sweep (PFSP + EntityGRU, 0.25B steps), selected by round robin on val maps
+carom-train exp=E6 tag=E6_lr1e-4 selfplay=pfsp seed=0 budget_steps=62500000 ppo.lr=1e-4 ppo.ent_coef=0.01
+carom-train exp=E6 tag=E6_lr3e-4 selfplay=pfsp seed=0 budget_steps=62500000 ppo.lr=3e-4 ppo.ent_coef=0.01
+carom-train exp=E6 tag=E6_lr1e-3 selfplay=pfsp seed=0 budget_steps=62500000 ppo.lr=1e-3 ppo.ent_coef=0.01
+carom-train exp=E6 tag=E6_lr3e-4_ent3e-3 selfplay=pfsp seed=0 budget_steps=62500000 ppo.lr=3e-4 ppo.ent_coef=0.003

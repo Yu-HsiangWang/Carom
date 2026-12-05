@@ -1,0 +1,94 @@
+{
+  "backend": "claude",
+  "prompt": "p4_simulate",
+  "rounds": [
+    {
+      "round": 1,
+      "score": 0.8489583333333334,
+      "errors": 0
+    },
+    {
+      "round": 2,
+      "score": 0.8958333333333334,
+      "errors": 0
+    },
+    {
+      "round": 3,
+      "score": 0.9322916666666666,
+      "errors": 0
+    },
+    {
+      "round": 4,
+      "score": 0.9479166666666666,
+      "errors": 0
+    },
+    {
+      "round": 5,
+      "score": 0.9583333333333334,
+      "errors": 0
+    },
+    {
+      "round": 6,
+      "score": 0.9635416666666666,
+      "errors": 0
+    }
+  ],
+  "best_round": 6,
+  "best_score": 0.9635416666666666,
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "input": 4,
+      "output": 37277,
+      "cache_read": 0,
+      "cache_write": 1848,
+      "usd": 0.377398,
+      "stop_reason": "end_turn"
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "input": 4,
+      "output": 8851,
+      "cache_read": 0,
+      "cache_write": 8944,
+      "usd": 0.110878,
+      "stop_reason": "end_turn"
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "input": 4,
+      "output": 10560,
+      "cache_read": 8944,
+      "cache_write": 7594,
+      "usd": 0.1254874,
+      "stop_reason": "end_turn"
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "input": 4,
+      "output": 8570,
+      "cache_read": 16538,
+      "cache_write": 7751,
+      "usd": 0.10673930000000001,
+      "stop_reason": "end_turn"
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "input": 4,
+      "output": 9088,
+      "cache_read": 24289,
+      "cache_write": 7788,
+      "usd": 0.1127869,
+      "stop_reason": "end_turn"
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "input": 4,
+      "output": 8808,
+      "cache_read": 32077,
+      "cache_write": 8137,
+      "usd": 0.11163819999999999,
+      "stop_reason": "end_turn"
+    }
+  ]
+}

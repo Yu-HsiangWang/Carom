@@ -1,0 +1,15 @@
+# The learner and start-state study: on-policy PPO vs off-policy DQN x standard spawns vs CSRL
+# resets (design doc section 17). Binary reward, mlp_stack body, fixed pool (three seed-0
+# self-play policies + bots), 150M agent-steps, 3 seeds.
+carom-train exp=E9 tag=E9_ppo_std_s0 selfplay=pool model=mlp_stack reward=binary budget_steps=150000000 monitor.every=10 seed=0
+carom-train exp=E9 tag=E9_ppo_csrl_s0 selfplay=pool model=mlp_stack reward=binary budget_steps=150000000 monitor.every=10 csrl.enabled=true seed=0
+carom-train exp=E9 tag=E9_dqn_std_s0 algo=dqn selfplay=pool model=q_stack reward=binary budget_steps=150000000 monitor.every=10 seed=0
+carom-train exp=E9 tag=E9_dqn_csrl_s0 algo=dqn selfplay=pool model=q_stack reward=binary budget_steps=150000000 monitor.every=10 csrl.enabled=true seed=0
+carom-train exp=E9 tag=E9_ppo_std_s1 selfplay=pool model=mlp_stack reward=binary budget_steps=150000000 monitor.every=10 seed=1
+carom-train exp=E9 tag=E9_ppo_csrl_s1 selfplay=pool model=mlp_stack reward=binary budget_steps=150000000 monitor.every=10 csrl.enabled=true seed=1
+carom-train exp=E9 tag=E9_dqn_std_s1 algo=dqn selfplay=pool model=q_stack reward=binary budget_steps=150000000 monitor.every=10 seed=1
+carom-train exp=E9 tag=E9_dqn_csrl_s1 algo=dqn selfplay=pool model=q_stack reward=binary budget_steps=150000000 monitor.every=10 csrl.enabled=true seed=1
+carom-train exp=E9 tag=E9_ppo_std_s2 selfplay=pool model=mlp_stack reward=binary budget_steps=150000000 monitor.every=10 seed=2
+carom-train exp=E9 tag=E9_ppo_csrl_s2 selfplay=pool model=mlp_stack reward=binary budget_steps=150000000 monitor.every=10 csrl.enabled=true seed=2
+carom-train exp=E9 tag=E9_dqn_std_s2 algo=dqn selfplay=pool model=q_stack reward=binary budget_steps=150000000 monitor.every=10 seed=2
+carom-train exp=E9 tag=E9_dqn_csrl_s2 algo=dqn selfplay=pool model=q_stack reward=binary budget_steps=150000000 monitor.every=10 csrl.enabled=true seed=2

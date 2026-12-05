@@ -1,0 +1,8 @@
+name: entity_gru
+hidden: 256
+d_token: 128
+n_layers: 1
+n_heads: 4
+ff_mult: 2
+asymmetric_critic: true
+frame_stack: 4

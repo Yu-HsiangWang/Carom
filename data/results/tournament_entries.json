@@ -1,0 +1,330 @@
+[
+  {
+    "id": "E1_fsp_s0",
+    "kind": "net",
+    "path": "runs/E1_fsp_s0_20261128_183828/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_fsp_s1",
+    "kind": "net",
+    "path": "runs/E1_fsp_s1_20261128_195027/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_fsp_s2",
+    "kind": "net",
+    "path": "runs/E1_fsp_s2_20261128_195238/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_league_s0",
+    "kind": "net",
+    "path": "runs/E1_league_s0_20261128_205558/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_league_s1",
+    "kind": "net",
+    "path": "runs/E1_league_s1_20261128_205918/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_league_s2",
+    "kind": "net",
+    "path": "runs/E1_league_s2_20261128_210218/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_naive_s0",
+    "kind": "net",
+    "path": "runs/E1_naive_s0_20261128_183828/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_naive_s1",
+    "kind": "net",
+    "path": "runs/E1_naive_s1_20261128_183829/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_naive_s2",
+    "kind": "net",
+    "path": "runs/E1_naive_s2_20261128_183828/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_pfsp_s0",
+    "kind": "net",
+    "path": "runs/E1_pfsp_s0_20261128_195457/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_pfsp_s1",
+    "kind": "net",
+    "path": "runs/E1_pfsp_s1_20261128_200157/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E1_pfsp_s2",
+    "kind": "net",
+    "path": "runs/E1_pfsp_s2_20261128_205328/final.pt",
+    "group": "E1",
+    "rules": "classic"
+  },
+  {
+    "id": "E2_mlp_gru_s0",
+    "kind": "net",
+    "path": "runs/E2_mlp_gru_s0_20261128_221918/final.pt",
+    "group": "E2",
+    "rules": "classic"
+  },
+  {
+    "id": "E2_mlp_gru_s1",
+    "kind": "net",
+    "path": "runs/E2_mlp_gru_s1_20261128_222208/final.pt",
+    "group": "E2",
+    "rules": "classic"
+  },
+  {
+    "id": "E2_mlp_stack_s0",
+    "kind": "net",
+    "path": "runs/E2_mlp_stack_s0_20261128_214548/final.pt",
+    "group": "E2",
+    "rules": "classic"
+  },
+  {
+    "id": "E2_mlp_stack_s1",
+    "kind": "net",
+    "path": "runs/E2_mlp_stack_s1_20261128_221508/final.pt",
+    "group": "E2",
+    "rules": "classic"
+  },
+  {
+    "id": "E3_dense_s0",
+    "kind": "net",
+    "path": "runs/E3_dense_s0_20261128_232014/final.pt",
+    "group": "E3",
+    "rules": "classic"
+  },
+  {
+    "id": "E3_dense_s1",
+    "kind": "net",
+    "path": "runs/E3_dense_s1_20261128_232014/final.pt",
+    "group": "E3",
+    "rules": "classic"
+  },
+  {
+    "id": "E3_sparse_s0",
+    "kind": "net",
+    "path": "runs/E3_sparse_s0_20261128_222428/final.pt",
+    "group": "E3",
+    "rules": "classic"
+  },
+  {
+    "id": "E3_sparse_s1",
+    "kind": "net",
+    "path": "runs/E3_sparse_s1_20261128_225038/final.pt",
+    "group": "E3",
+    "rules": "classic"
+  },
+  {
+    "id": "E6_lr1e-3",
+    "kind": "net",
+    "path": "runs/E6_lr1e-3_20261128_180743/final.pt",
+    "group": "E6",
+    "rules": "classic"
+  },
+  {
+    "id": "E6_lr1e-4",
+    "kind": "net",
+    "path": "runs/E6_lr1e-4_20261128_180743/final.pt",
+    "group": "E6",
+    "rules": "classic"
+  },
+  {
+    "id": "E6_lr3e-4",
+    "kind": "net",
+    "path": "runs/E6_lr3e-4_20261128_180743/final.pt",
+    "group": "E6",
+    "rules": "classic"
+  },
+  {
+    "id": "E6_lr3e-4_ent3e-3",
+    "kind": "net",
+    "path": "runs/E6_lr3e-4_ent3e-3_20261128_180744/final.pt",
+    "group": "E6",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_dqn_csrl_s0",
+    "kind": "net",
+    "path": "runs/E9_dqn_csrl_s0_20261129_005044/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_dqn_csrl_s1",
+    "kind": "net",
+    "path": "runs/E9_dqn_csrl_s1_20261129_031904/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_dqn_csrl_s2",
+    "kind": "net",
+    "path": "runs/E9_dqn_csrl_s2_20261129_052744/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_dqn_std_s0",
+    "kind": "net",
+    "path": "runs/E9_dqn_std_s0_20261129_003404/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_dqn_std_s1",
+    "kind": "net",
+    "path": "runs/E9_dqn_std_s1_20261129_022924/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_dqn_std_s2",
+    "kind": "net",
+    "path": "runs/E9_dqn_std_s2_20261129_052554/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_csrl_s0",
+    "kind": "net",
+    "path": "runs/E9_ppo_csrl_s0_20261129_002854/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_csrl_s1",
+    "kind": "net",
+    "path": "runs/E9_ppo_csrl_s1_20261129_020204/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_csrl_s2",
+    "kind": "net",
+    "path": "runs/E9_ppo_csrl_s2_20261129_042354/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_drill_s0",
+    "kind": "net",
+    "path": "runs/E9_ppo_drill_s0_20261129_195912/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_drill_s1",
+    "kind": "net",
+    "path": "runs/E9_ppo_drill_s1_20261129_204952/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_drill_s2",
+    "kind": "net",
+    "path": "runs/E9_ppo_drill_s2_20261129_213902/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_std_s0",
+    "kind": "net",
+    "path": "runs/E9_ppo_std_s0_20261128_232014/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_std_s1",
+    "kind": "net",
+    "path": "runs/E9_ppo_std_s1_20261129_014624/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "E9_ppo_std_s2",
+    "kind": "net",
+    "path": "runs/E9_ppo_std_s2_20261129_033924/final.pt",
+    "group": "E9",
+    "rules": "classic"
+  },
+  {
+    "id": "claude_p1_minimal",
+    "kind": "code",
+    "path": "data/results/codegen/claude/p1_minimal/best.py",
+    "group": "LLM",
+    "llm": "claude",
+    "prompt": "p1_minimal",
+    "rules": "classic"
+  },
+  {
+    "id": "claude_p2_tactics_cot",
+    "kind": "code",
+    "path": "data/results/codegen/claude/p2_tactics_cot/best.py",
+    "group": "LLM",
+    "llm": "claude",
+    "prompt": "p2_tactics_cot",
+    "rules": "classic"
+  },
+  {
+    "id": "claude_p3_fewshot",
+    "kind": "code",
+    "path": "data/results/codegen/claude/p3_fewshot/best.py",
+    "group": "LLM",
+    "llm": "claude",
+    "prompt": "p3_fewshot",
+    "rules": "classic"
+  },
+  {
+    "id": "random",
+    "kind": "scripted",
+    "bot": "random",
+    "group": "Bot",
+    "rules": "any"
+  },
+  {
+    "id": "chaser",
+    "kind": "scripted",
+    "bot": "chaser",
+    "group": "Bot",
+    "rules": "any"
+  },
+  {
+    "id": "sniper",
+    "kind": "scripted",
+    "bot": "sniper",
+    "group": "Bot",
+    "rules": "any"
+  },
+  {
+    "id": "kiter",
+    "kind": "scripted",
+    "bot": "kiter",
+    "group": "Bot",
+    "rules": "any"
+  }
+]

@@ -1,0 +1,10 @@
+# Fixed opponent pool (the learner and start-state study): frozen policies + scripted bots, no
+# self-play, no learner snapshots. Entries are glob patterns; the latest match is used.
+# Default: the seed-0 naive, FSP and PFSP self-play policies.
+name: pool
+ckpts:
+  - runs/E1_naive_s0_*/final.pt
+  - runs/E1_fsp_s0_*/final.pt
+  - runs/E1_pfsp_s0_*/final.pt
+bot_frac: 0.5
+bots: [random, chaser, sniper, kiter]

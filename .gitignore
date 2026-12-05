@@ -1,0 +1,17 @@
+.venv/
+runs/
+plan/
+.superpowers/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+data/results/raw/
+.DS_Store
+.claude/
+# local secrets (API keys) — never commit
+.env
+.env.*
+!.env.example

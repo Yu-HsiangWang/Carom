@@ -1,0 +1,4 @@
+# Binary: win/loss only (+1 / -1 / 0 draw). Same as `sparse`, which predates this name.
+name: binary
+hit_reward: 0.0
+anneal_frac: 0.5

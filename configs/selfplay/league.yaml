@@ -1,0 +1,8 @@
+name: league
+shares: [0.5, 0.25, 0.25]      # main, main_exploiter, league_exploiter
+main_self_frac: 0.35
+power: 2.0
+exploiter_threshold: 0.7
+exploiter_min_episodes: 200
+exploiter_max_iters: 100
+league_reset_prob: 0.25

@@ -1,0 +1,7 @@
+# The champion run: showcase champions (deployment models, not used in held-out comparisons),
+# one per reward design, all map families incl. maze training maps, 15% scripted bots in the
+# pool, and the CSRL curriculum with attack and dodge (incoming-fire) drills for the first 80%
+# of training.
+carom-train exp=E8 tag=E8_dense selfplay=pfsp reward=dense maps=all_mazes selfplay.bot_frac=0.15 budget_steps=1000000000 csrl.enabled=true csrl.p_defense=0.5 csrl.until_frac=0.8 seed=0
+carom-train exp=E8 tag=E8_sparse selfplay=pfsp reward=shaped maps=all_mazes selfplay.bot_frac=0.15 budget_steps=1000000000 csrl.enabled=true csrl.p_defense=0.5 csrl.until_frac=0.8 seed=0
+carom-train exp=E8 tag=E8_binary selfplay=pfsp reward=binary maps=all_mazes selfplay.bot_frac=0.15 budget_steps=1000000000 csrl.enabled=true csrl.p_defense=0.5 csrl.until_frac=0.8 seed=0

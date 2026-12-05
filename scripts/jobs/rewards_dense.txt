@@ -1,0 +1,3 @@
+# The reward comparison's dense-reward follow-up (potential-based shaping), for the 3-way reward ablation
+carom-train exp=E3 tag=E3_dense_s0 selfplay=pfsp reward=dense seed=0
+carom-train exp=E3 tag=E3_dense_s1 selfplay=pfsp reward=dense seed=1

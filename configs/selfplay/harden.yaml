@@ -1,0 +1,12 @@
+# The stress test's adversarial fine-tune (docs/stress_test.md). Warm-start from a finished
+# run with init.run; the run's own pool keeps PFSP self-play going, and the frozen exploiters
+# listed in `adversaries` (checkpoint paths or globs, latest match) are drawn for `adv_frac` of
+# the arena groups. adv_frac=0 is the matched control: same pool, budget and step size, no
+# exploiters.
+name: harden
+adversaries: []
+adv_frac: 0.5
+self_frac: 0.2
+power: 2.0
+bot_frac: 0.0
+bots: [chaser, sniper, kiter]

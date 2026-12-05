@@ -1,0 +1,41 @@
+{
+  "score": 0.8489583333333334,
+  "per_opponent": {
+    "chaser": {
+      "win": 0.75,
+      "draw": 0.03125,
+      "loss": 0.21875,
+      "accuracy": 0.296028880866426,
+      "mean_len_s": 8.58125,
+      "loss_causes": {
+        "self_hit": 4,
+        "out_aimed": 4
+      }
+    },
+    "sniper": {
+      "win": 0.9375,
+      "draw": 0.0,
+      "loss": 0.0625,
+      "accuracy": 0.27692307692307694,
+      "mean_len_s": 21.1375,
+      "loss_causes": {
+        "self_hit": 1,
+        "out_aimed": 1
+      }
+    },
+    "kiter": {
+      "win": 0.84375,
+      "draw": 0.0,
+      "loss": 0.15625,
+      "accuracy": 0.2413793103448276,
+      "mean_len_s": 8.99375,
+      "loss_causes": {
+        "self_hit": 4,
+        "out_aimed": 1
+      }
+    }
+  },
+  "errors": 0,
+  "dead": false,
+  "last_error": ""
+}

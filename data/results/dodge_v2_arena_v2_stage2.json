@@ -1,0 +1,111 @@
+{
+  "drills": 256,
+  "split": "test_id",
+  "seed": 0,
+  "results": {
+    "rl_sparse": {
+      "label": "RL\u00b7Sparse",
+      "off": {
+        "1": {
+          "drills": 203.0,
+          "volley": 1.0,
+          "reflex": 0.0,
+          "hit_rate": 0.014778325123152709,
+          "dodge_rate": 0.9852216748768473
+        },
+        "3": {
+          "drills": 203.0,
+          "volley": 3.0,
+          "reflex": 0.0,
+          "hit_rate": 0.08374384236453201,
+          "dodge_rate": 0.916256157635468
+        },
+        "5": {
+          "drills": 203.0,
+          "volley": 5.0,
+          "reflex": 0.0,
+          "hit_rate": 0.32019704433497537,
+          "dodge_rate": 0.6798029556650247
+        }
+      }
+    },
+    "rl_dense": {
+      "label": "RL\u00b7Dense",
+      "off": {
+        "1": {
+          "drills": 203.0,
+          "volley": 1.0,
+          "reflex": 0.0,
+          "hit_rate": 0.10344827586206896,
+          "dodge_rate": 0.896551724137931
+        },
+        "3": {
+          "drills": 203.0,
+          "volley": 3.0,
+          "reflex": 0.0,
+          "hit_rate": 0.22660098522167488,
+          "dodge_rate": 0.7733990147783252
+        },
+        "5": {
+          "drills": 203.0,
+          "volley": 5.0,
+          "reflex": 0.0,
+          "hit_rate": 0.4236453201970443,
+          "dodge_rate": 0.5763546798029557
+        }
+      }
+    },
+    "rl_binary": {
+      "label": "RL\u00b7Binary",
+      "off": {
+        "1": {
+          "drills": 203.0,
+          "volley": 1.0,
+          "reflex": 0.0,
+          "hit_rate": 0.009852216748768473,
+          "dodge_rate": 0.9901477832512315
+        },
+        "3": {
+          "drills": 203.0,
+          "volley": 3.0,
+          "reflex": 0.0,
+          "hit_rate": 0.09359605911330049,
+          "dodge_rate": 0.9064039408866995
+        },
+        "5": {
+          "drills": 203.0,
+          "volley": 5.0,
+          "reflex": 0.0,
+          "hit_rate": 0.3497536945812808,
+          "dodge_rate": 0.6502463054187192
+        }
+      }
+    },
+    "rl_omni": {
+      "label": "RL\u00b7Omni",
+      "off": {
+        "1": {
+          "drills": 203.0,
+          "volley": 1.0,
+          "reflex": 0.0,
+          "hit_rate": 0.014778325123152709,
+          "dodge_rate": 0.9852216748768473
+        },
+        "3": {
+          "drills": 203.0,
+          "volley": 3.0,
+          "reflex": 0.0,
+          "hit_rate": 0.07389162561576355,
+          "dodge_rate": 0.9261083743842364
+        },
+        "5": {
+          "drills": 203.0,
+          "volley": 5.0,
+          "reflex": 0.0,
+          "hit_rate": 0.27586206896551724,
+          "dodge_rate": 0.7241379310344828
+        }
+      }
+    }
+  }
+}

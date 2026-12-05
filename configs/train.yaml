@@ -1,0 +1,93 @@
+# Training configuration (composed with the Hydra compose API by carom-train).
+defaults:
+  - selfplay: pfsp
+  - model: entity_gru
+  - reward: shaped
+  - maps: all
+  - _self_
+
+algo: ppo                 # ppo (on-policy, SelfPlayTrainer) | dqn (off-policy, DQNTrainer)
+exp: dev
+tag: null
+seed: 0
+device: cuda
+num_envs: 8192
+budget_steps: 250000000   # agent-steps simulated (2 per arena-step), equal across schemes
+runs_root: runs
+save_every: 20            # iterations between resume checkpoints
+checkpoint_fracs: [0.2, 0.4, 0.6, 0.8]
+env: {}                   # EnvConfig overrides
+ppo:                      # PPOConfig (all fields explicit for reproducibility)
+  lr: 3.0e-4
+  lr_final_frac: 0.1
+  warmup_iters: 10
+  epochs: 2
+  num_minibatches: 16
+  chunk_len: 32
+  rollout_len: 64
+  clip: 0.2
+  vf_coef: 0.5
+  ent_coef: 0.003         # selected by the hyperparameter sweep (data/results/hyperparameter_selection.json)
+  ent_coef_final: 0.001
+  max_grad_norm: 0.5
+  target_kl: 0.02
+  gamma: 0.995
+  gae_lambda: 0.95
+  bf16: true
+  micro_batches: 4
+dqn:                      # DQNConfig for algo=dqn (the learner and start-state study); all fields explicit
+  lr: 3.0e-4
+  gamma: 0.995
+  n_step: 5
+  batch_size: 4096
+  grad_steps: 8
+  replay_steps: 256
+  learning_starts: 32
+  target_period: 2000
+  eps_base: 0.4
+  eps_alpha: 7.0
+  huber_delta: 1.0
+  max_grad_norm: 10.0
+  iter_steps: 64
+  bf16: true
+pool:
+  snapshot_every: 10
+  cache_size: 16
+opponents:
+  n_groups: 16
+  rotate_per_iter: 1
+csrl:                     # CSRL constrained reset curriculum (design doc section 17); off by default
+  enabled: false
+  t_curr_frac: 0.5
+  t_block_frac: 0.02
+  n_candidates: 64
+  fire_range: 6.0
+  min_sep: 1.5
+  aim_tol_deg: 10.0
+  w_aim: 0.5
+  p_defense: 0.0          # share of goals that are incoming-fire (dodge) drills
+  drill_min_dist: 4.5
+  drill_max_dist: 7.5
+  until_frac: 1.0         # share of the budget with CSRL starts (champions: 0.8)
+omni:                     # OmniReset bank + success-guided sampling (design doc section 18); off
+  enabled: false
+  spawn_share: 0.25
+  sgs: true
+  sgs_target: 0.5
+  sgs_temperature: 2.0
+  sgs_floor: 0.05
+  sgs_window: 100
+  fan: false              # seventh region: the dodge drill fired as a 2-5 shell fan (Arena rules)
+init:                     # warm start (a fine-tune); off by default
+  run: null               # run directory (glob, latest match): its final.pt weights and its pool
+extend:                   # keep training while the learning curve still climbs; off by default
+  enabled: false
+  window: 0.25
+  min_gain: 0.02
+  step: 0.5
+  max_factor: 2.0
+  saturation: 0.97
+monitor:
+  every: 50
+  games: 128
+  bots: [random, chaser, sniper, kiter]

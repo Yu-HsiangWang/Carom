@@ -1,0 +1,24 @@
+{
+  "plan": {
+    "league_s2": [
+      "runs/E13A_fresh_league_s2_20261202_023247/final.pt",
+      "runs/E13A_init_league_s2_20261202_023837/final.pt",
+      "runs/E7_league_s2_20261129_073505/final.pt"
+    ],
+    "fsp_s0": [
+      "runs/E13A_fresh_fsp_s0_20261202_032208/final.pt",
+      "runs/E13A_init_fsp_s0_20261202_032907/final.pt",
+      "runs/E7_fsp_s0_20261129_060755/final.pt"
+    ],
+    "fsp_s1": [
+      "runs/E13A_fresh_fsp_s1_20261202_033848/final.pt",
+      "runs/E13A_init_fsp_s1_20261202_033957/final.pt",
+      "runs/E7_fsp_s1_20261129_063625/final.pt"
+    ]
+  },
+  "victims": {
+    "league_s2": "runs/E1_league_s2_20261128_210218/final.pt",
+    "fsp_s0": "runs/E1_fsp_s0_20261128_183828/final.pt",
+    "fsp_s1": "runs/E1_fsp_s1_20261128_195027/final.pt"
+  }
+}

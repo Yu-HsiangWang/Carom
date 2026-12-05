@@ -1,0 +1,54 @@
+{
+  "backend": "qwen",
+  "prompt": "p1_minimal",
+  "rounds": [
+    {
+      "round": 1,
+      "score": 0.369140625,
+      "errors": 90656
+    },
+    {
+      "round": 2,
+      "score": 0.369140625,
+      "errors": 0
+    },
+    {
+      "round": 3,
+      "score": 0.369140625,
+      "errors": 0
+    },
+    {
+      "round": 4,
+      "score": 0.369140625,
+      "errors": 0
+    }
+  ],
+  "best_round": 1,
+  "best_score": 0.369140625,
+  "usage": [
+    {
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "input": 893,
+      "output": 1053,
+      "usd": 0.0
+    },
+    {
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "input": 2225,
+      "output": 1068,
+      "usd": 0.0
+    },
+    {
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "input": 3548,
+      "output": 1100,
+      "usd": 0.0
+    },
+    {
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "input": 4903,
+      "output": 1100,
+      "usd": 0.0
+    }
+  ]
+}

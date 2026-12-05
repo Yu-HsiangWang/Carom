@@ -1,0 +1,5 @@
+# Arena v1 RL-Omni: the best reward baseline (dense; at 250M steps the self-play scheme and
+# reward comparisons scored dense 0.85 > sparse 0.79 > binary 0.61 vs bots) plus resets from an
+# OmniReset bank (spawn 25%, contact, aim, near-kill, dodge, bank shot), filled by CSRL's
+# constrained sampler and picked by success-guided sampling.
+carom-train exp=E10 tag=E10_omni selfplay=pfsp reward=dense maps=all_mazes selfplay.bot_frac=0.15 num_envs=4096 budget_steps=1000000000 omni.enabled=true +env.volley_max=5 +env.volley_cooldown=3.0 +env.shell_max_bounces=5 +env.shell_lifetime=5.0 +env.max_shells=10 +env.fog_of_war=false +env.shell_obs_range=24.0 +env.ballistic_sight=true extend.enabled=true seed=0

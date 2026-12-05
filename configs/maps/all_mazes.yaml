@@ -1,0 +1,4 @@
+# All four families incl. extra maze-training maps (showcase champions only;
+# research runs never train on mazes, which stay a held-out test family).
+name: all_mazes
+families: [blocks, rooms, pillars, mazes]

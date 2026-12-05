@@ -1,0 +1,9 @@
+{
+  "opponent": "chaser",
+  "games": 1024,
+  "baseline": 0.80078125,
+  "mask_enemy_15": 0.79052734375,
+  "reset_memory_30": 0.81201171875,
+  "kl_enemy_hidden": 0.6000449657440186,
+  "mirror_agreement": 0.04144531115889549
+}

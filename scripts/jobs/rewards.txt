@@ -1,0 +1,3 @@
+# The reward comparison: sparse reward (no hit shaping)
+carom-train exp=E3 tag=E3_sparse_s0 selfplay=pfsp reward=sparse seed=0
+carom-train exp=E3 tag=E3_sparse_s1 selfplay=pfsp reward=sparse seed=1

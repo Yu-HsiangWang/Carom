@@ -1,0 +1,130 @@
+<!doctype html>
+<!-- AI-generated with Claude Code (Claude Opus 5.5), directed by Henry Bao; the map editor's markup with Claude (Claude app) for Yu-Hsiang (Vito) Wang. See ATTRIBUTION.md. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carom — RL vs LLM robot tanks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><b>C</b>AROM <span>self-play RL vs LLM-written code</span></div>
+    <div class="topbar-actions">
+      <button id="menu-btn" class="ghost" aria-expanded="true" aria-controls="drawer">Controls</button>
+      <button id="live-btn" class="ghost" aria-expanded="true" aria-controls="live">Live</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside id="drawer" class="drawer">
+      <section>
+        <h2>Mode</h2>
+        <div class="seg" role="radiogroup" aria-label="mode">
+          <button class="seg-btn active" data-mode="showcase" role="radio" aria-checked="true">Showcase</button>
+          <button class="seg-btn" data-mode="watch" role="radio" aria-checked="false">Watch</button>
+          <button class="seg-btn" data-mode="play" role="radio" aria-checked="false">Play</button>
+        </div>
+        <p id="mode-help" class="hint">A 3-minute deathmatch between up to 7 agents: dead tanks respawn, most kills (Arena v2: most points) wins.</p>
+      </section>
+
+      <section>
+        <div class="section-head"><h2 id="pick-title">Contestants</h2><span id="pick-count" class="count"></span></div>
+        <div id="picker" class="picker" aria-live="polite"></div>
+      </section>
+
+      <section id="opts-showcase">
+        <h2>Broadcast</h2>
+        <label class="row">Matches <input id="rounds" type="number" min="1" max="200" value="3"></label>
+        <label class="row">Speed
+          <select id="speed"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select>
+        </label>
+      </section>
+
+      <section>
+        <h2>Arena</h2>
+        <label class="toggle"><input type="checkbox" id="ov-reflex" checked> Dodge reflex</label>
+        <p class="hint">Every AI tank (never yours) swaps a drive or turn that a shell in the air would hit for the closest safe one; turret and fire stay its own. Takes effect at the next Start.</p>
+      </section>
+
+      <section id="map-section">
+        <h2>Map</h2>
+        <div class="seg seg2" role="radiogroup" aria-label="map">
+          <button id="map-random" class="seg-btn active" role="radio" aria-checked="true">Random map</button>
+          <button id="map-mine" class="seg-btn" role="radio" aria-checked="false" disabled>My map</button>
+        </div>
+        <div class="map-row">
+          <canvas id="map-thumb" width="132" height="132" aria-label="your map"></canvas>
+          <div>
+            <button id="map-edit" class="ghost">Draw a map</button>
+            <p id="map-status" class="map-status">No map drawn yet.</p>
+          </div>
+        </div>
+        <p class="hint">Draw walls with the mouse, then press Start: every mode plays on your map. The agents never trained on it, so it is also a test of how well they generalize.</p>
+      </section>
+
+      <section id="opts-play" class="hidden">
+        <h2>View</h2>
+        <label class="toggle"><input type="checkbox" id="ov-fog" checked> Fog of war (see what your tank sees)</label>
+        <p class="hint"><kbd>W</kbd><kbd>S</kbd> drive · <kbd>A</kbd><kbd>D</kbd> turn · mouse aims · <kbd>click</kbd>/<kbd>space</kbd> fire</p>
+      </section>
+
+      <button id="start" class="start">Start</button>
+      <p id="status" class="status" role="status">connecting…</p>
+    </aside>
+
+    <section class="stage">
+      <div class="arena-wrap">
+        <canvas id="arena" width="900" height="900" aria-label="arena"></canvas>
+        <div class="card round-card"><small>MATCH</small><b id="round">–</b></div>
+        <div class="card time-card"><small>TIME LEFT</small><b id="time">60.0</b><em id="zone">zone open</em></div>
+        <div id="banner" class="banner hidden"></div>
+      </div>
+      <div id="editor-bar" class="editor-bar hidden" role="toolbar" aria-label="map editor">
+        <div class="ed-row">
+          <div class="seg seg2 ed-tools">
+            <button class="seg-btn active" data-tool="1">Wall</button>
+            <button class="seg-btn" data-tool="0">Erase</button>
+          </div>
+          <label class="toggle"><input type="checkbox" id="ed-mirror" checked> Mirror</label>
+          <button id="ed-undo" class="ghost" title="Ctrl+Z">Undo</button>
+          <button id="ed-clear" class="ghost">Clear</button>
+          <button id="ed-sample" class="ghost">Random start</button>
+          <button id="ed-load" class="ghost">Load</button>
+          <button id="ed-save" class="ghost">Save</button>
+          <button id="ed-done" class="ed-done">Done</button>
+          <input id="ed-file" type="file" accept=".json,.txt" hidden>
+        </div>
+        <p class="ed-help">Drag to draw · right-drag erases · the grey border stays wall · <span id="ed-mirror-hint"></span></p>
+        <p id="ed-status" class="map-status" aria-live="polite"></p>
+      </div>
+      <ol id="board" class="board" aria-label="scoreboard"></ol>
+    </section>
+
+    <aside id="live" class="live" aria-label="live view of the selected tank">
+      <div class="live-head"><b>LIVE</b><span>what one tank sees, thinks and presses</span></div>
+      <div id="live-chips" class="chips"></div>
+      <div class="lens-wrap">
+        <canvas id="lens" width="640" height="640" aria-label="zoomed view of the selected tank"></canvas>
+        <span id="lens-cap" class="lens-cap calm">waiting for a match</span>
+      </div>
+      <dl class="brain">
+        <dt>SEES</dt><dd id="live-sees">–</dd>
+        <dt>THINKS</dt><dd id="live-thinks">–</dd>
+        <dt>PRESSES</dt><dd id="live-presses">–</dd>
+      </dl>
+      <h3>LOG</h3>
+      <ol id="live-log" class="log" aria-live="polite"></ol>
+    </aside>
+  </main>
+  <script src="/static/motion.js"></script>
+  <script src="/static/rehearsal.js"></script>
+  <script src="/static/live.js"></script>
+  <script src="/static/arena2.js"></script>
+  <script src="/static/editor.js"></script>
+  <script src="/static/game.js"></script>
+</body>
+</html>

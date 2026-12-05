@@ -1,0 +1,66 @@
+{
+  "backend": "claude",
+  "prompt": "p2_tactics_cot",
+  "rounds": [
+    {
+      "round": 1,
+      "score": 0.56640625,
+      "errors": 0
+    },
+    {
+      "round": 2,
+      "score": 0.787109375,
+      "errors": 0
+    },
+    {
+      "round": 3,
+      "score": 0.7890625,
+      "errors": 0
+    },
+    {
+      "round": 4,
+      "score": 0.814453125,
+      "errors": 0
+    }
+  ],
+  "best_round": 4,
+  "best_score": 0.814453125,
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "input": 4,
+      "output": 19980,
+      "cache_read": 0,
+      "cache_write": 1428,
+      "usd": 0.203378,
+      "stop_reason": "end_turn"
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "input": 4,
+      "output": 22342,
+      "cache_read": 1428,
+      "cache_write": 7422,
+      "usd": 0.2421258,
+      "stop_reason": "end_turn"
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "input": 4,
+      "output": 9619,
+      "cache_read": 8850,
+      "cache_write": 7946,
+      "usd": 0.116948,
+      "stop_reason": "end_turn"
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "input": 4,
+      "output": 11925,
+      "cache_read": 16796,
+      "cache_write": 8095,
+      "usd": 0.1411751,
+      "stop_reason": "end_turn"
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "drills": 512,
+  "split": "test_id",
+  "rules": "classic",
+  "volley": 1,
+  "rows": [
+    {
+      "id": "claude_p2_tactics_cot",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.03339882121807466,
+      "dodge_rate": 0.9666011787819253
+    },
+    {
+      "id": "claude_p3_fewshot",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.07858546168958742,
+      "dodge_rate": 0.9214145383104125
+    },
+    {
+      "id": "claude_p1_minimal",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.13555992141453832,
+      "dodge_rate": 0.8644400785854617
+    },
+    {
+      "id": "E9_dqn_std_s1",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.2357563850687623,
+      "dodge_rate": 0.7642436149312377
+    },
+    {
+      "id": "E9_dqn_std_s2",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.2593320235756385,
+      "dodge_rate": 0.7406679764243616
+    },
+    {
+      "id": "E3_dense_s1",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.29273084479371314,
+      "dodge_rate": 0.7072691552062869
+    },
+    {
+      "id": "E9_dqn_csrl_s2",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.29273084479371314,
+      "dodge_rate": 0.7072691552062869
+    },
+    {
+      "id": "E9_dqn_std_s0",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.29469548133595286,
+      "dodge_rate": 0.7053045186640472
+    },
+    {
+      "id": "E9_dqn_csrl_s1",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.32023575638506874,
+      "dodge_rate": 0.6797642436149313
+    },
+    {
+      "id": "E9_ppo_drill_s0",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.33988212180746563,
+      "dodge_rate": 0.6601178781925343
+    },
+    {
+      "id": "E9_ppo_std_s0",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.3418467583497053,
+      "dodge_rate": 0.6581532416502947
+    },
+    {
+      "id": "E9_dqn_csrl_s0",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.35363457760314343,
+      "dodge_rate": 0.6463654223968566
+    },
+    {
+      "id": "E1_naive_s1",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.35952848722986247,
+      "dodge_rate": 0.6404715127701375
+    },
+    {
+      "id": "E1_league_s0",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.36345776031434185,
+      "dodge_rate": 0.6365422396856582
+    },
+    {
+      "id": "E3_dense_s0",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.3654223968565815,
+      "dodge_rate": 0.6345776031434185
+    },
+    {
+      "id": "E1_pfsp_s0",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.3929273084479371,
+      "dodge_rate": 0.6070726915520629
+    },
+    {
+      "id": "E1_league_s1",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.4165029469548134,
+      "dodge_rate": 0.5834970530451866
+    },
+    {
+      "id": "E1_naive_s0",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.43222003929273084,
+      "dodge_rate": 0.5677799607072691
+    },
+    {
+      "id": "E1_fsp_s1",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.47347740667976423,
+      "dodge_rate": 0.5265225933202358
+    },
+    {
+      "id": "E3_sparse_s0",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.47347740667976423,
+      "dodge_rate": 0.5265225933202358
+    },
+    {
+      "id": "E1_pfsp_s1",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.481335952848723,
+      "dodge_rate": 0.518664047151277
+    },
+    {
+      "id": "E9_ppo_drill_s2",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.48526522593320237,
+      "dodge_rate": 0.5147347740667976
+    },
+    {
+      "id": "E9_ppo_drill_s1",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.48919449901768175,
+      "dodge_rate": 0.5108055009823183
+    },
+    {
+      "id": "E1_fsp_s0",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.518664047151277,
+      "dodge_rate": 0.481335952848723
+    },
+    {
+      "id": "E9_ppo_csrl_s0",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.5225933202357563,
+      "dodge_rate": 0.47740667976424367
+    },
+    {
+      "id": "E1_naive_s2",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.5245579567779961,
+      "dodge_rate": 0.4754420432220039
+    },
+    {
+      "id": "E9_ppo_std_s1",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.5383104125736738,
+      "dodge_rate": 0.46168958742632615
+    },
+    {
+      "id": "E9_ppo_std_s2",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.5383104125736738,
+      "dodge_rate": 0.46168958742632615
+    },
+    {
+      "id": "kiter",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.5481335952848723,
+      "dodge_rate": 0.45186640471512773
+    },
+    {
+      "id": "E9_ppo_csrl_s2",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.555992141453831,
+      "dodge_rate": 0.444007858546169
+    },
+    {
+      "id": "E6_lr3e-4_ent3e-3",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.5579567779960707,
+      "dodge_rate": 0.4420432220039293
+    },
+    {
+      "id": "E1_pfsp_s2",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.6149312377210217,
+      "dodge_rate": 0.38506876227897835
+    },
+    {
+      "id": "E6_lr1e-3",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.6463654223968566,
+      "dodge_rate": 0.35363457760314343
+    },
+    {
+      "id": "E6_lr3e-4",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.6522593320235757,
+      "dodge_rate": 0.34774066797642433
+    },
+    {
+      "id": "E9_ppo_csrl_s1",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.6699410609037328,
+      "dodge_rate": 0.33005893909626716
+    },
+    {
+      "id": "E2_mlp_stack_s0",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.6777996070726916,
+      "dodge_rate": 0.3222003929273084
+    },
+    {
+      "id": "E1_fsp_s2",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.7092337917485265,
+      "dodge_rate": 0.2907662082514735
+    },
+    {
+      "id": "E1_league_s2",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.7269155206286837,
+      "dodge_rate": 0.2730844793713163
+    },
+    {
+      "id": "E3_sparse_s1",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.75049115913556,
+      "dodge_rate": 0.24950884086444003
+    },
+    {
+      "id": "chaser",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.7721021611001965,
+      "dodge_rate": 0.22789783889980353
+    },
+    {
+      "id": "E2_mlp_gru_s1",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.787819253438114,
+      "dodge_rate": 0.212180746561886
+    },
+    {
+      "id": "E2_mlp_gru_s0",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.9017681728880157,
+      "dodge_rate": 0.0982318271119843
+    },
+    {
+      "id": "E2_mlp_stack_s1",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.9056974459724951,
+      "dodge_rate": 0.09430255402750487
+    },
+    {
+      "id": "random",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.925343811394892,
+      "dodge_rate": 0.07465618860510803
+    },
+    {
+      "id": "E6_lr1e-4",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.93713163064833,
+      "dodge_rate": 0.06286836935166995
+    },
+    {
+      "id": "idle",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.9980353634577603,
+      "dodge_rate": 0.0019646365422396617
+    },
+    {
+      "id": "sniper",
+      "drills": 509.0,
+      "volley": 1.0,
+      "hit_rate": 0.9980353634577603,
+      "dodge_rate": 0.0019646365422396617
+    }
+  ]
+}

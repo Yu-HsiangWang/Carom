@@ -1,0 +1,5 @@
+# The architecture comparison (PFSP)
+carom-train exp=E2 tag=E2_mlp_stack_s0 selfplay=pfsp model=mlp_stack seed=0
+carom-train exp=E2 tag=E2_mlp_stack_s1 selfplay=pfsp model=mlp_stack seed=1
+carom-train exp=E2 tag=E2_mlp_gru_s0 selfplay=pfsp model=mlp_gru seed=0
+carom-train exp=E2 tag=E2_mlp_gru_s1 selfplay=pfsp model=mlp_gru seed=1

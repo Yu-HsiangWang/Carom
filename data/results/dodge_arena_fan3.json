@@ -1,0 +1,106 @@
+{
+  "drills": 512,
+  "split": "test_id",
+  "rules": "arena",
+  "volley": 3,
+  "rows": [
+    {
+      "id": "claude_arena_p4_simulate",
+      "drills": 509.0,
+      "volley": 3.0,
+      "hit_rate": 0.18467583497053044,
+      "dodge_rate": 0.8153241650294696
+    },
+    {
+      "id": "E10_omni_fan",
+      "drills": 509.0,
+      "volley": 3.0,
+      "hit_rate": 0.32023575638506874,
+      "dodge_rate": 0.6797642436149313
+    },
+    {
+      "id": "E10_omni_more",
+      "drills": 509.0,
+      "volley": 3.0,
+      "hit_rate": 0.35363457760314343,
+      "dodge_rate": 0.6463654223968566
+    },
+    {
+      "id": "E10_omni",
+      "drills": 509.0,
+      "volley": 3.0,
+      "hit_rate": 0.3693516699410609,
+      "dodge_rate": 0.6306483300589392
+    },
+    {
+      "id": "E10_binary",
+      "drills": 509.0,
+      "volley": 3.0,
+      "hit_rate": 0.5717092337917485,
+      "dodge_rate": 0.42829076620825146
+    },
+    {
+      "id": "E10_sparse",
+      "drills": 509.0,
+      "volley": 3.0,
+      "hit_rate": 0.6031434184675835,
+      "dodge_rate": 0.39685658153241654
+    },
+    {
+      "id": "E11_dodger_mse",
+      "drills": 509.0,
+      "volley": 3.0,
+      "hit_rate": 0.8958742632612967,
+      "dodge_rate": 0.10412573673870329
+    },
+    {
+      "id": "kiter",
+      "drills": 509.0,
+      "volley": 3.0,
+      "hit_rate": 0.9017681728880157,
+      "dodge_rate": 0.0982318271119843
+    },
+    {
+      "id": "chaser",
+      "drills": 509.0,
+      "volley": 3.0,
+      "hit_rate": 0.9155206286836935,
+      "dodge_rate": 0.08447937131630645
+    },
+    {
+      "id": "E10_dense",
+      "drills": 509.0,
+      "volley": 3.0,
+      "hit_rate": 0.931237721021611,
+      "dodge_rate": 0.06876227897838905
+    },
+    {
+      "id": "E11_dodger_ce",
+      "drills": 509.0,
+      "volley": 3.0,
+      "hit_rate": 0.9390962671905697,
+      "dodge_rate": 0.06090373280943029
+    },
+    {
+      "id": "random",
+      "drills": 509.0,
+      "volley": 3.0,
+      "hit_rate": 0.9901768172888016,
+      "dodge_rate": 0.00982318271119842
+    },
+    {
+      "id": "idle",
+      "drills": 509.0,
+      "volley": 3.0,
+      "hit_rate": 0.9980353634577603,
+      "dodge_rate": 0.0019646365422396617
+    },
+    {
+      "id": "sniper",
+      "drills": 509.0,
+      "volley": 3.0,
+      "hit_rate": 0.9980353634577603,
+      "dodge_rate": 0.0019646365422396617
+    }
+  ]
+}

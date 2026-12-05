@@ -1,0 +1,66 @@
+{
+  "backend": "claude",
+  "prompt": "p3_fewshot",
+  "rounds": [
+    {
+      "round": 1,
+      "score": 0.81640625,
+      "errors": 0
+    },
+    {
+      "round": 2,
+      "score": 0.80859375,
+      "errors": 0
+    },
+    {
+      "round": 3,
+      "score": 0.76953125,
+      "errors": 0
+    },
+    {
+      "round": 4,
+      "score": 0.791015625,
+      "errors": 0
+    }
+  ],
+  "best_round": 1,
+  "best_score": 0.81640625,
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "input": 4,
+      "output": 27510,
+      "cache_read": 0,
+      "cache_write": 1772,
+      "usd": 0.279538,
+      "stop_reason": "end_turn"
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "input": 4,
+      "output": 12311,
+      "cache_read": 1772,
+      "cache_write": 7408,
+      "usd": 0.1418152,
+      "stop_reason": "end_turn"
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "input": 4,
+      "output": 12182,
+      "cache_read": 9180,
+      "cache_write": 7836,
+      "usd": 0.142336,
+      "stop_reason": "end_turn"
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "input": 4,
+      "output": 12454,
+      "cache_read": 17016,
+      "cache_write": 7922,
+      "usd": 0.1460546,
+      "stop_reason": "end_turn"
+    }
+  ]
+}

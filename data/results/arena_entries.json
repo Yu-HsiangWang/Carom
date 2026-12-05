@@ -1,0 +1,95 @@
+[
+  {
+    "id": "E10_binary",
+    "kind": "net",
+    "path": "runs/E10_binary_20261129_032504/final.pt",
+    "group": "E10",
+    "rules": "arena"
+  },
+  {
+    "id": "E10_dense",
+    "kind": "net",
+    "path": "runs/E10_dense_20261129_032504/final.pt",
+    "group": "E10",
+    "rules": "arena"
+  },
+  {
+    "id": "E10_omni",
+    "kind": "net",
+    "path": "runs/E10_omni_20261129_085830/final.pt",
+    "group": "E10",
+    "rules": "arena"
+  },
+  {
+    "id": "E10_omni_fan",
+    "kind": "net",
+    "path": "runs/E10_omni_fan_20261129_195939/final.pt",
+    "group": "E10",
+    "rules": "arena"
+  },
+  {
+    "id": "E10_omni_more",
+    "kind": "net",
+    "path": "runs/E10_omni_more_20261129_195939/final.pt",
+    "group": "E10",
+    "rules": "arena"
+  },
+  {
+    "id": "E10_sparse",
+    "kind": "net",
+    "path": "runs/E10_sparse_20261129_032504/final.pt",
+    "group": "E10",
+    "rules": "arena"
+  },
+  {
+    "id": "E11_dodger_ce",
+    "kind": "net",
+    "path": "runs/E11_dodger_ce_20261129_031811/final.pt",
+    "group": "E11",
+    "rules": "arena"
+  },
+  {
+    "id": "E11_dodger_mse",
+    "kind": "net",
+    "path": "runs/E11_dodger_mse_20261129_031811/final.pt",
+    "group": "E11",
+    "rules": "arena"
+  },
+  {
+    "id": "claude_arena_p4_simulate",
+    "kind": "code",
+    "path": "data/results/codegen_arena/claude/p4_simulate/best.py",
+    "group": "LLM",
+    "llm": "claude",
+    "prompt": "p4_simulate",
+    "rules": "arena"
+  },
+  {
+    "id": "random",
+    "kind": "scripted",
+    "bot": "random",
+    "group": "Bot",
+    "rules": "any"
+  },
+  {
+    "id": "chaser",
+    "kind": "scripted",
+    "bot": "chaser",
+    "group": "Bot",
+    "rules": "any"
+  },
+  {
+    "id": "sniper",
+    "kind": "scripted",
+    "bot": "sniper",
+    "group": "Bot",
+    "rules": "any"
+  },
+  {
+    "id": "kiter",
+    "kind": "scripted",
+    "bot": "kiter",
+    "group": "Bot",
+    "rules": "any"
+  }
+]

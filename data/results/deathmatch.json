@@ -1,0 +1,362 @@
+{
+  "matches": [
+    {
+      "map": 0,
+      "ids": [
+        "claude_arena_p4_simulate",
+        "E10_sparse",
+        "E10_dense",
+        "E10_binary",
+        "E10_omni_fan",
+        "E11_dodger_mse"
+      ],
+      "kills": [
+        9,
+        13,
+        11,
+        8,
+        15,
+        10
+      ],
+      "deaths": [
+        8,
+        15,
+        13,
+        12,
+        11,
+        18
+      ],
+      "ricochet_kills": [
+        6,
+        10,
+        9,
+        6,
+        11,
+        7
+      ],
+      "winner": "E10_omni_fan"
+    },
+    {
+      "map": 1,
+      "ids": [
+        "claude_arena_p4_simulate",
+        "E10_sparse",
+        "E10_dense",
+        "E10_binary",
+        "E10_omni_fan",
+        "E11_dodger_mse"
+      ],
+      "kills": [
+        8,
+        13,
+        9,
+        9,
+        14,
+        7
+      ],
+      "deaths": [
+        10,
+        14,
+        10,
+        12,
+        11,
+        16
+      ],
+      "ricochet_kills": [
+        6,
+        8,
+        9,
+        7,
+        7,
+        4
+      ],
+      "winner": "E10_omni_fan"
+    },
+    {
+      "map": 2,
+      "ids": [
+        "claude_arena_p4_simulate",
+        "E10_sparse",
+        "E10_dense",
+        "E10_binary",
+        "E10_omni_fan",
+        "E11_dodger_mse"
+      ],
+      "kills": [
+        11,
+        8,
+        12,
+        10,
+        15,
+        2
+      ],
+      "deaths": [
+        4,
+        13,
+        13,
+        11,
+        10,
+        17
+      ],
+      "ricochet_kills": [
+        7,
+        6,
+        10,
+        7,
+        11,
+        2
+      ],
+      "winner": "E10_omni_fan"
+    },
+    {
+      "map": 3,
+      "ids": [
+        "claude_arena_p4_simulate",
+        "E10_sparse",
+        "E10_dense",
+        "E10_binary",
+        "E10_omni_fan",
+        "E11_dodger_mse"
+      ],
+      "kills": [
+        13,
+        13,
+        18,
+        9,
+        9,
+        7
+      ],
+      "deaths": [
+        8,
+        13,
+        12,
+        13,
+        13,
+        18
+      ],
+      "ricochet_kills": [
+        9,
+        10,
+        12,
+        9,
+        6,
+        3
+      ],
+      "winner": "E10_dense"
+    },
+    {
+      "map": 4,
+      "ids": [
+        "claude_arena_p4_simulate",
+        "E10_sparse",
+        "E10_dense",
+        "E10_binary",
+        "E10_omni_fan",
+        "E11_dodger_mse"
+      ],
+      "kills": [
+        9,
+        12,
+        11,
+        7,
+        12,
+        11
+      ],
+      "deaths": [
+        10,
+        11,
+        12,
+        10,
+        11,
+        17
+      ],
+      "ricochet_kills": [
+        7,
+        9,
+        9,
+        7,
+        8,
+        5
+      ],
+      "winner": null
+    },
+    {
+      "map": 5,
+      "ids": [
+        "claude_arena_p4_simulate",
+        "E10_sparse",
+        "E10_dense",
+        "E10_binary",
+        "E10_omni_fan",
+        "E11_dodger_mse"
+      ],
+      "kills": [
+        14,
+        7,
+        8,
+        12,
+        11,
+        6
+      ],
+      "deaths": [
+        6,
+        13,
+        12,
+        13,
+        7,
+        15
+      ],
+      "ricochet_kills": [
+        10,
+        6,
+        8,
+        10,
+        9,
+        5
+      ],
+      "winner": "claude_arena_p4_simulate"
+    },
+    {
+      "map": 6,
+      "ids": [
+        "claude_arena_p4_simulate",
+        "E10_sparse",
+        "E10_dense",
+        "E10_binary",
+        "E10_omni_fan",
+        "E11_dodger_mse"
+      ],
+      "kills": [
+        8,
+        13,
+        5,
+        10,
+        16,
+        7
+      ],
+      "deaths": [
+        10,
+        10,
+        11,
+        12,
+        9,
+        13
+      ],
+      "ricochet_kills": [
+        7,
+        12,
+        1,
+        8,
+        14,
+        6
+      ],
+      "winner": "E10_omni_fan"
+    },
+    {
+      "map": 7,
+      "ids": [
+        "claude_arena_p4_simulate",
+        "E10_sparse",
+        "E10_dense",
+        "E10_binary",
+        "E10_omni_fan",
+        "E11_dodger_mse"
+      ],
+      "kills": [
+        9,
+        12,
+        11,
+        12,
+        10,
+        8
+      ],
+      "deaths": [
+        7,
+        12,
+        13,
+        10,
+        13,
+        15
+      ],
+      "ricochet_kills": [
+        7,
+        7,
+        10,
+        8,
+        8,
+        5
+      ],
+      "winner": "E10_binary"
+    }
+  ],
+  "agents": [
+    {
+      "id": "E10_omni_fan",
+      "label": "RL\u00b7Omni",
+      "kills": 102,
+      "deaths": 85,
+      "kd": 1.2,
+      "ricochet_kills": 74,
+      "ricochet_share": 0.725,
+      "wins": 4,
+      "kills_per_match": 12.75
+    },
+    {
+      "id": "E10_sparse",
+      "label": "RL\u00b7Sparse",
+      "kills": 91,
+      "deaths": 101,
+      "kd": 0.901,
+      "ricochet_kills": 68,
+      "ricochet_share": 0.747,
+      "wins": 0,
+      "kills_per_match": 11.38
+    },
+    {
+      "id": "E10_dense",
+      "label": "RL\u00b7Dense",
+      "kills": 85,
+      "deaths": 96,
+      "kd": 0.885,
+      "ricochet_kills": 68,
+      "ricochet_share": 0.8,
+      "wins": 1,
+      "kills_per_match": 10.62
+    },
+    {
+      "id": "claude_arena_p4_simulate",
+      "label": "Claude",
+      "kills": 81,
+      "deaths": 63,
+      "kd": 1.286,
+      "ricochet_kills": 59,
+      "ricochet_share": 0.728,
+      "wins": 1,
+      "kills_per_match": 10.12
+    },
+    {
+      "id": "E10_binary",
+      "label": "RL\u00b7Binary",
+      "kills": 77,
+      "deaths": 93,
+      "kd": 0.828,
+      "ricochet_kills": 62,
+      "ricochet_share": 0.805,
+      "wins": 1,
+      "kills_per_match": 9.62
+    },
+    {
+      "id": "E11_dodger_mse",
+      "label": "Dodger",
+      "kills": 58,
+      "deaths": 129,
+      "kd": 0.45,
+      "ricochet_kills": 37,
+      "ricochet_share": 0.638,
+      "wins": 0,
+      "kills_per_match": 7.25
+    }
+  ],
+  "match_steps": 2700,
+  "respawn_delay": 75
+}

@@ -1,0 +1,414 @@
+{
+  "drills": 256,
+  "split": "test_id",
+  "seed": 0,
+  "results": {
+    "e14_omni_play": {
+      "label": "Omni\u00b7play",
+      "off": {
+        "1": {
+          "drills": 203.0,
+          "volley": 1.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.0,
+          "dodge_rate": 1.0,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 1.0
+        },
+        "3": {
+          "drills": 203.0,
+          "volley": 3.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.06896551724137931,
+          "dodge_rate": 0.9310344827586207,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 0.9310344827586207
+        },
+        "5": {
+          "drills": 203.0,
+          "volley": 5.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.2561576354679803,
+          "dodge_rate": 0.7438423645320197,
+          "escapable": 193.0,
+          "dodge_rate_escapable": 0.7772020725388601
+        }
+      },
+      "system0": {
+        "1": {
+          "drills": 203.0,
+          "volley": 1.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.0,
+          "dodge_rate": 1.0,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 1.0
+        },
+        "3": {
+          "drills": 203.0,
+          "volley": 3.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.0,
+          "dodge_rate": 1.0,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 1.0
+        },
+        "5": {
+          "drills": 203.0,
+          "volley": 5.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.029556650246305417,
+          "dodge_rate": 0.9704433497536946,
+          "escapable": 193.0,
+          "dodge_rate_escapable": 1.0
+        }
+      }
+    },
+    "e14_omni_dodge": {
+      "label": "Omni\u00b7dodge",
+      "off": {
+        "1": {
+          "drills": 203.0,
+          "volley": 1.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.2512315270935961,
+          "dodge_rate": 0.7487684729064039,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 0.7487684729064039
+        },
+        "3": {
+          "drills": 203.0,
+          "volley": 3.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.45320197044334976,
+          "dodge_rate": 0.5467980295566502,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 0.5467980295566502
+        },
+        "5": {
+          "drills": 203.0,
+          "volley": 5.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.7142857142857143,
+          "dodge_rate": 0.2857142857142857,
+          "escapable": 193.0,
+          "dodge_rate_escapable": 0.30051813471502586
+        }
+      },
+      "system0": {
+        "1": {
+          "drills": 203.0,
+          "volley": 1.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.0,
+          "dodge_rate": 1.0,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 1.0
+        },
+        "3": {
+          "drills": 203.0,
+          "volley": 3.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.0,
+          "dodge_rate": 1.0,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 1.0
+        },
+        "5": {
+          "drills": 203.0,
+          "volley": 5.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.029556650246305417,
+          "dodge_rate": 0.9704433497536946,
+          "escapable": 193.0,
+          "dodge_rate_escapable": 1.0
+        }
+      }
+    },
+    "e14_omni_aim": {
+      "label": "Omni\u00b7aim",
+      "off": {
+        "1": {
+          "drills": 203.0,
+          "volley": 1.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.19704433497536947,
+          "dodge_rate": 0.8029556650246306,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 0.8029556650246306
+        },
+        "3": {
+          "drills": 203.0,
+          "volley": 3.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.41379310344827586,
+          "dodge_rate": 0.5862068965517242,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 0.5862068965517242
+        },
+        "5": {
+          "drills": 203.0,
+          "volley": 5.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.6108374384236454,
+          "dodge_rate": 0.38916256157635465,
+          "escapable": 193.0,
+          "dodge_rate_escapable": 0.40932642487046633
+        }
+      },
+      "system0": {
+        "1": {
+          "drills": 203.0,
+          "volley": 1.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.0,
+          "dodge_rate": 1.0,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 1.0
+        },
+        "3": {
+          "drills": 203.0,
+          "volley": 3.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.0,
+          "dodge_rate": 1.0,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 1.0
+        },
+        "5": {
+          "drills": 203.0,
+          "volley": 5.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.029556650246305417,
+          "dodge_rate": 0.9704433497536946,
+          "escapable": 193.0,
+          "dodge_rate_escapable": 1.0
+        }
+      }
+    },
+    "e14_sparse_play": {
+      "label": "Sparse\u00b7play",
+      "off": {
+        "1": {
+          "drills": 203.0,
+          "volley": 1.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.009852216748768473,
+          "dodge_rate": 0.9901477832512315,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 0.9901477832512315
+        },
+        "3": {
+          "drills": 203.0,
+          "volley": 3.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.06896551724137931,
+          "dodge_rate": 0.9310344827586207,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 0.9310344827586207
+        },
+        "5": {
+          "drills": 203.0,
+          "volley": 5.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.19704433497536947,
+          "dodge_rate": 0.8029556650246306,
+          "escapable": 193.0,
+          "dodge_rate_escapable": 0.8393782383419689
+        }
+      },
+      "system0": {
+        "1": {
+          "drills": 203.0,
+          "volley": 1.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.0,
+          "dodge_rate": 1.0,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 1.0
+        },
+        "3": {
+          "drills": 203.0,
+          "volley": 3.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.0,
+          "dodge_rate": 1.0,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 1.0
+        },
+        "5": {
+          "drills": 203.0,
+          "volley": 5.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.029556650246305417,
+          "dodge_rate": 0.9704433497536946,
+          "escapable": 193.0,
+          "dodge_rate_escapable": 1.0
+        }
+      }
+    },
+    "e14_sparse_dodge": {
+      "label": "Sparse\u00b7dodge",
+      "off": {
+        "1": {
+          "drills": 203.0,
+          "volley": 1.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.15763546798029557,
+          "dodge_rate": 0.8423645320197044,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 0.8423645320197044
+        },
+        "3": {
+          "drills": 203.0,
+          "volley": 3.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.3399014778325123,
+          "dodge_rate": 0.6600985221674878,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 0.6600985221674878
+        },
+        "5": {
+          "drills": 203.0,
+          "volley": 5.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.6157635467980296,
+          "dodge_rate": 0.3842364532019704,
+          "escapable": 193.0,
+          "dodge_rate_escapable": 0.40414507772020725
+        }
+      },
+      "system0": {
+        "1": {
+          "drills": 203.0,
+          "volley": 1.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.0,
+          "dodge_rate": 1.0,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 1.0
+        },
+        "3": {
+          "drills": 203.0,
+          "volley": 3.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.0,
+          "dodge_rate": 1.0,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 1.0
+        },
+        "5": {
+          "drills": 203.0,
+          "volley": 5.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.029556650246305417,
+          "dodge_rate": 0.9704433497536946,
+          "escapable": 193.0,
+          "dodge_rate_escapable": 1.0
+        }
+      }
+    },
+    "e14_sparse_aim": {
+      "label": "Sparse\u00b7aim",
+      "off": {
+        "1": {
+          "drills": 203.0,
+          "volley": 1.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.1625615763546798,
+          "dodge_rate": 0.8374384236453202,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 0.8374384236453202
+        },
+        "3": {
+          "drills": 203.0,
+          "volley": 3.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.3842364532019704,
+          "dodge_rate": 0.6157635467980296,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 0.6157635467980296
+        },
+        "5": {
+          "drills": 203.0,
+          "volley": 5.0,
+          "reflex": 0.0,
+          "shield": "off",
+          "hit_rate": 0.5862068965517241,
+          "dodge_rate": 0.4137931034482759,
+          "escapable": 193.0,
+          "dodge_rate_escapable": 0.43523316062176165
+        }
+      },
+      "system0": {
+        "1": {
+          "drills": 203.0,
+          "volley": 1.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.0,
+          "dodge_rate": 1.0,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 1.0
+        },
+        "3": {
+          "drills": 203.0,
+          "volley": 3.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.0,
+          "dodge_rate": 1.0,
+          "escapable": 203.0,
+          "dodge_rate_escapable": 1.0
+        },
+        "5": {
+          "drills": 203.0,
+          "volley": 5.0,
+          "reflex": 0.0,
+          "shield": "system0",
+          "hit_rate": 0.029556650246305417,
+          "dodge_rate": 0.9704433497536946,
+          "escapable": 193.0,
+          "dodge_rate_escapable": 1.0
+        }
+      }
+    }
+  },
+  "escapable": {
+    "1": 203.0,
+    "3": 203.0,
+    "5": 193.0
+  }
+}

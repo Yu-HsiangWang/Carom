@@ -1,0 +1,72 @@
+{
+  "backend": "claude",
+  "model": "claude-opus-5-5",
+  "saved": true,
+  "lines": 1591,
+  "attempts": [
+    {
+      "attempt": 0,
+      "seconds": 998.8,
+      "error": null,
+      "smoke": {
+        "points": [
+          3.0,
+          1.0,
+          2.0,
+          2.0,
+          4.0,
+          2.0,
+          0.0
+        ],
+        "kills": [
+          3,
+          1,
+          2,
+          2,
+          4,
+          2,
+          1
+        ],
+        "deaths": [
+          1,
+          2,
+          6,
+          0,
+          2,
+          0,
+          5
+        ],
+        "self_kills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "winners": [
+          4,
+          -1
+        ],
+        "seconds": 30.0,
+        "arenas": 2,
+        "errors": 0,
+        "dead": false,
+        "last_error": "",
+        "ms": 1.2199700810015202
+      },
+      "lines": 1591,
+      "usage": {
+        "model": "claude-opus-5-5",
+        "input": 4,
+        "output": 108170,
+        "cache_read": 0,
+        "cache_write": 2818,
+        "usd": 2.177506,
+        "stop_reason": "end_turn"
+      }
+    }
+  ],
+  "usd": 2.1775
+}

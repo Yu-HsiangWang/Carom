@@ -1,0 +1,10 @@
+# DQN Q-network for the learner and start-state study: dueling head over the 54 joint actions
+# on the mlp_stack body.
+name: q_stack
+hidden: 256
+d_token: 128
+n_layers: 1
+n_heads: 4
+ff_mult: 2
+asymmetric_critic: false
+frame_stack: 4

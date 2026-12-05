@@ -1,0 +1,5 @@
+name: pfsp
+self_frac: 0.2
+power: 2.0
+bot_frac: 0.0        # >0 mixes scripted bots into the pool (showcase champions only)
+bots: [chaser, sniper, kiter]

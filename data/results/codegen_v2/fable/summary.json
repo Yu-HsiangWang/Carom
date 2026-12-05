@@ -1,0 +1,88 @@
+{
+  "backend": "claude",
+  "model": "claude-fable-5-2",
+  "saved": true,
+  "lines": 1175,
+  "attempts": [
+    {
+      "attempt": 0,
+      "seconds": 1312.4,
+      "error": "no ```python block defining class Controller in the reply",
+      "smoke": null,
+      "lines": 0,
+      "usage": {
+        "model": "claude-fable-5-2",
+        "input": 4,
+        "output": 128000,
+        "cache_read": 0,
+        "cache_write": 2818,
+        "usd": 5.148212,
+        "stop_reason": "max_tokens"
+      }
+    },
+    {
+      "attempt": 1,
+      "seconds": 548.7,
+      "error": null,
+      "smoke": {
+        "points": [
+          5.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          -3.0
+        ],
+        "kills": [
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "deaths": [
+          1,
+          1,
+          6,
+          1,
+          2,
+          1,
+          4
+        ],
+        "self_kills": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          3
+        ],
+        "winners": [
+          0,
+          0
+        ],
+        "seconds": 30.0,
+        "arenas": 2,
+        "errors": 0,
+        "dead": false,
+        "last_error": "",
+        "ms": 0.3805529678033458
+      },
+      "lines": 1175,
+      "usage": {
+        "model": "claude-fable-5-2",
+        "input": 4,
+        "output": 55145,
+        "cache_read": 0,
+        "cache_write": 10866,
+        "usd": 2.314492,
+        "stop_reason": "end_turn"
+      }
+    }
+  ],
+  "usd": 7.4627
+}

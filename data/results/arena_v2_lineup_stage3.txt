@@ -1,0 +1,59 @@
+E12 lineup measurements after stage 3 (2026-12-01). measure_motion.py: Arena v2, items on, no web reflex,
+val maps, seed 7, 120 s rounds. Points = kills - self-kills. Nets: E12_{sparse,dense,binary,omni}_s{1,2,3}/final.pt.
+In the comparisons, A is the first lineup named in the section title and B the second.
+
+== Stage-3 lineup (12 arenas; same settings as e12_lineup_s1_vs_s2.txt)
+items=on arenas=12 seconds=120 wall=146s max_speed=2.6
+tank            speed  still%  nodrive% picks/min  kills deaths  self  points
+Claude·Opus      1.74    18.5      23.5      0.29     57     40     5      52
+Claude·Fable     2.00    12.9      16.1      1.25     48     55     4      44
+RL·Sparse        2.09    10.9      15.2      0.12     54     33     2      52
+RL·Dense         1.80    17.7      25.9      0.12     47     34     3      44
+RL·Binary        1.57    20.4      29.7      0.12     51     24     2      49
+RL·Omni          1.69    19.8      28.6      0.04     41     17     0      41
+Dodger           1.65    19.0      28.4      0.17      5    144    28     -23
+
+== Stage 2 (A) -> stage 3 (B), same lineup slots
+24 tank-minutes per tank in each lineup
+
+tank               still% A->B     picks/min          K/D (kills/deaths)    kills/min      points
+Claude·Opus      20.5 ->  18.5  0.46 -> 0.29 1.61 ( 71/ 44) -> 1.43 ( 57/ 40) 2.96 -> 2.38   69 ->   52
+Claude·Fable     12.1 ->  12.9  1.21 -> 1.25 1.49 ( 82/ 55) -> 0.87 ( 48/ 55) 3.42 -> 2.00   74 ->   44
+RL·Sparse        13.1 ->  10.9  0.08 -> 0.12 1.32 ( 53/ 40) -> 1.64 ( 54/ 33) 2.21 -> 2.25   51 ->   52
+RL·Dense         25.4 ->  17.7  0.08 -> 0.12 0.76 ( 41/ 54) -> 1.38 ( 47/ 34) 1.71 -> 1.96   37 ->   44
+RL·Binary        12.7 ->  20.4  0.08 -> 0.12 1.40 ( 49/ 35) -> 2.12 ( 51/ 24) 2.04 -> 2.12   47 ->   49
+RL·Omni          19.2 ->  19.8  0.12 -> 0.04 2.32 ( 65/ 28) -> 2.41 ( 41/ 17) 2.71 -> 1.71   62 ->   41
+Dodger           19.2 ->  19.0  0.00 -> 0.17 0.08 ( 12/153) -> 0.03 (  5/144) 0.50 -> 0.21   -3 ->  -23
+
+== Stage 1 (A) -> stage 3 (B), same lineup slots
+24 tank-minutes per tank in each lineup
+
+tank               still% A->B     picks/min          K/D (kills/deaths)    kills/min      points
+Claude·Opus      18.0 ->  18.5  0.29 -> 0.29 1.52 ( 91/ 60) -> 1.43 ( 57/ 40) 3.79 -> 2.38   89 ->   52
+Claude·Fable     12.6 ->  12.9  1.46 -> 1.25 1.77 (110/ 62) -> 0.87 ( 48/ 55) 4.58 -> 2.00  107 ->   44
+RL·Sparse         4.0 ->  10.9  0.08 -> 0.12 0.82 (100/122) -> 1.64 ( 54/ 33) 4.17 -> 2.25   90 ->   52
+RL·Dense         10.8 ->  17.7  0.00 -> 0.12 0.65 ( 66/102) -> 1.38 ( 47/ 34) 2.75 -> 1.96   63 ->   44
+RL·Binary         4.2 ->  20.4  0.04 -> 0.12 0.95 ( 93/ 98) -> 2.12 ( 51/ 24) 3.88 -> 2.12   88 ->   49
+RL·Omni          10.2 ->  19.8  0.17 -> 0.04 1.96 (141/ 72) -> 2.41 ( 41/ 17) 5.88 -> 1.71  140 ->   41
+Dodger           18.4 ->  19.0  0.17 -> 0.17 0.19 ( 29/153) -> 0.03 (  5/144) 1.21 -> 0.21   14 ->  -23
+
+== Head to head: stage-1 and stage-3 nets of the same reward in one lineup (24 arenas each)
+items=on arenas=24 seconds=120 wall=207s max_speed=2.6
+tank            speed  still%  nodrive% picks/min  kills deaths  self  points
+Claude·Opus      1.66    18.5      23.7      0.33    120    105     3     117
+Claude·Fable     1.99    12.5      15.3      1.44    151    133    17     134
+RL·Sparse·s1     2.42     3.0       3.8      0.12    162    219    14     148
+RL·Sparse·s3     2.11    10.2      14.5      0.15    147     73     1     146
+RL·Omni·s1       2.11     8.9      11.9      0.02    191    135     6     185
+RL·Omni·s3       1.73    20.6      29.1      0.12    117     52     3     114
+Dodger           1.73    17.8      26.3      0.17     37    295    43      -6
+
+items=on arenas=24 seconds=120 wall=209s max_speed=2.6
+tank            speed  still%  nodrive% picks/min  kills deaths  self  points
+Claude·Opus      1.68    18.5      23.5      0.23    203     86     4     199
+Claude·Fable     2.01    12.7      15.7      1.46    170    119    11     159
+RL·Binary·s1     2.30     3.8       4.6      0.04    161    189     8     153
+RL·Binary·s3     1.56    21.4      30.4      0.00    127     72     5     122
+RL·Dense·s1      1.89    11.2      14.5      0.08    102    198     8      94
+RL·Dense·s3      1.95    14.9      21.6      0.06    142     68     2     140
+Dodger           1.61    20.6      29.9      0.08     45    297    41       4

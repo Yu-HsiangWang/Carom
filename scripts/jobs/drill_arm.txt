@@ -1,0 +1,4 @@
+# The drill arm: PPO + CSRL with incoming-fire drills (E9_ppo_csrl plus csrl.p_defense=0.5), 3 seeds.
+carom-train exp=E9 tag=E9_ppo_drill_s0 selfplay=pool model=mlp_stack reward=binary budget_steps=150000000 monitor.every=10 csrl.enabled=true csrl.p_defense=0.5 seed=0
+carom-train exp=E9 tag=E9_ppo_drill_s1 selfplay=pool model=mlp_stack reward=binary budget_steps=150000000 monitor.every=10 csrl.enabled=true csrl.p_defense=0.5 seed=1
+carom-train exp=E9 tag=E9_ppo_drill_s2 selfplay=pool model=mlp_stack reward=binary budget_steps=150000000 monitor.every=10 csrl.enabled=true csrl.p_defense=0.5 seed=2

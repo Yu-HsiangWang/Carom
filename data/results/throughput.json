@@ -1,0 +1,65 @@
+[
+  {
+    "device": "cuda",
+    "num_envs": 256,
+    "env_sps": 41573,
+    "env_policy_sps": 34257,
+    "gpu_mem_mb": 50
+  },
+  {
+    "device": "cuda",
+    "num_envs": 1024,
+    "env_sps": 210400,
+    "env_policy_sps": 121002,
+    "gpu_mem_mb": 181
+  },
+  {
+    "device": "cuda",
+    "num_envs": 4096,
+    "env_sps": 556685,
+    "env_policy_sps": 440290,
+    "gpu_mem_mb": 669
+  },
+  {
+    "device": "cuda",
+    "num_envs": 8192,
+    "env_sps": 937933,
+    "env_policy_sps": 684836,
+    "gpu_mem_mb": 1328
+  },
+  {
+    "device": "cuda",
+    "num_envs": 16384,
+    "env_sps": 1282998,
+    "env_policy_sps": 923169,
+    "gpu_mem_mb": 2646
+  },
+  {
+    "device": "cpu",
+    "num_envs": 1,
+    "env_sps": 717,
+    "env_policy_sps": 296,
+    "gpu_mem_mb": 0
+  },
+  {
+    "device": "cpu",
+    "num_envs": 16,
+    "env_sps": 8779,
+    "env_policy_sps": 3912,
+    "gpu_mem_mb": 0
+  },
+  {
+    "device": "cpu",
+    "num_envs": 64,
+    "env_sps": 27410,
+    "env_policy_sps": 10950,
+    "gpu_mem_mb": 0
+  },
+  {
+    "device": "cpu",
+    "num_envs": 256,
+    "env_sps": 25016,
+    "env_policy_sps": 15746,
+    "gpu_mem_mb": 0
+  }
+]

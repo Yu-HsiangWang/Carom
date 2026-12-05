@@ -1,0 +1,37 @@
+E12 lineup measurement, 2026-12-01 ~02:57: stage-1 vs stage-2 final.pt for the four RL tanks;
+Claude Opus/Fable programs and Dodger unchanged. measure_motion.py, val maps, seed 7, items on,
+no web reflex, 12 arenas x 120 s (24 tank-minutes per tank). Laptop on battery.
+
+--- stage-1 weights ---
+items=on arenas=12 seconds=120 wall=110s max_speed=2.6
+tank            speed  still%  nodrive% picks/min  kills deaths  self  points
+Claude·Opus      1.73    18.0      23.0      0.29     91     60     2      89
+Claude·Fable     2.03    12.6      15.7      1.46    110     62     3     107
+RL·Sparse        2.37     4.0       4.9      0.08    100    122    10      90
+RL·Dense         1.93    10.8      14.0      0.00     66    102     3      63
+RL·Binary        2.33     4.2       5.7      0.04     93     98     5      88
+RL·Omni          2.04    10.2      13.7      0.17    141     72     1     140
+Dodger           1.69    18.4      26.9      0.17     29    153    15      14
+
+--- stage-2 weights ---
+items=on arenas=12 seconds=120 wall=112s max_speed=2.6
+tank            speed  still%  nodrive% picks/min  kills deaths  self  points
+Claude·Opus      1.71    20.5      25.2      0.46     71     44     2      69
+Claude·Fable     2.01    12.1      14.9      1.21     82     55     8      74
+RL·Sparse        1.89    13.1      18.0      0.08     53     40     2      51
+RL·Dense         1.54    25.4      31.8      0.08     41     54     4      37
+RL·Binary        1.92    12.7      16.8      0.08     49     35     2      47
+RL·Omni          1.82    19.2      26.3      0.12     65     28     3      62
+Dodger           1.65    19.2      28.2      0.00     12    153    15      -3
+
+--- side by side ---
+24 tank-minutes per tank in each lineup
+
+tank             still% s1->s2     picks/min          K/D (kills/deaths)    kills/min      points
+Claude·Opus      18.0 ->  20.5  0.29 -> 0.46 1.52 ( 91/ 60) -> 1.61 ( 71/ 44) 3.79 -> 2.96   89 ->   69
+Claude·Fable     12.6 ->  12.1  1.46 -> 1.21 1.77 (110/ 62) -> 1.49 ( 82/ 55) 4.58 -> 3.42  107 ->   74
+RL·Sparse         4.0 ->  13.1  0.08 -> 0.08 0.82 (100/122) -> 1.32 ( 53/ 40) 4.17 -> 2.21   90 ->   51
+RL·Dense         10.8 ->  25.4  0.00 -> 0.08 0.65 ( 66/102) -> 0.76 ( 41/ 54) 2.75 -> 1.71   63 ->   37
+RL·Binary         4.2 ->  12.7  0.04 -> 0.08 0.95 ( 93/ 98) -> 1.40 ( 49/ 35) 3.88 -> 2.04   88 ->   47
+RL·Omni          10.2 ->  19.2  0.17 -> 0.12 1.96 (141/ 72) -> 2.32 ( 65/ 28) 5.88 -> 2.71  140 ->   62
+Dodger           18.4 ->  19.2  0.17 -> 0.00 0.19 ( 29/153) -> 0.08 ( 12/153) 1.21 -> 0.50   14 ->   -3
