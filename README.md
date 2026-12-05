@@ -38,7 +38,7 @@ Every mode can also run on a map you draw (**Map → Draw a map**). Before a mat
 
 ## Video Links
 
-- **Demo** (3–5 minutes, for a non-specialist audience, no code): TBD (`videos/demo.mp4`).
+- **Demo** (4:09, for a non-specialist audience, no code): [videos/demo.mp4](videos/demo.mp4).
 - **Technical walkthrough** (9:48: code structure, the ML techniques, the key contributions): [videos/walkthrough.mp4](videos/walkthrough.mp4).
 
 ## Evaluation
